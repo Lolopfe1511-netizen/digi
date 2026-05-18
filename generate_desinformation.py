@@ -848,7 +848,7 @@ warn(doc, "Soziale Netzwerke entfernen oft die Metadaten (EXIF) von "
           "eine Fälschung – der Kontext bleibt entscheidend.")
 
 # ---------------------------------------------------------------- FAZIT
-activity(doc, "", "Fazit & persönliche Reflexion")
+activity(doc, "", "Fazit und persönliche Reflexion")
 
 para(doc, "Desinformation begegnet uns täglich – in sozialen "
           "Netzwerken, in Videos und in Nachrichten. Dieses Projekt hat "
@@ -868,7 +868,7 @@ para(doc, "[Hier in 4–6 Sätzen ergänzen: Was war neu für "
           "Was werdet ihr in Zukunft anders machen?]")
 
 # ---------------------------------------------------------------- QUELLEN
-activity(doc, "", "Quellen & nützliche Werkzeuge")
+activity(doc, "", "Quellen und nützliche Werkzeuge")
 
 subheading(doc, "Faktencheck-Portale")
 bullet(doc, "CORRECTIV – Faktencheck")
